@@ -1,0 +1,18 @@
+[project]
+name = "code-rag"
+version = "0.1.0"
+description = "Codebase file scanner for indexing"
+requires-python = ">=3.10"
+dependencies = [
+    "gitignore-parser>=0.1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["*_test.py", "test_*.py"]
+addopts = "-q"
